@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uma surpresa para você ❤️</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      overflow: hidden;
+      background: linear-gradient(135deg, #240018, #5c0038, #b30059);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 520px;
+      text-align: center;
+      padding: 35px 24px;
+      border-radius: 28px;
+      background: rgba(255, 255, 255, 0.13);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      position: relative;
+      z-index: 2;
+      animation: aparecer 1.2s ease forwards;
+    }
+
+    @keyframes aparecer {
+      from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.96);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .foto {
+      width: 105px;
+      height: 105px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.18);
+      border: 3px solid rgba(255,255,255,0.8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 48px;
+      box-shadow: 0 0 28px rgba(255, 160, 210, 0.5);
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 14px;
+      line-height: 1.2;
+    }
+
+    .nome {
+      color: #ffd1e8;
+      text-shadow: 0 0 16px rgba(255, 190, 220, 0.9);
+    }
+
+    p {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+
+    .assinatura {
+      margin-top: 22px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #ffd1e8;
+    }
+
+    button {
+      margin-top: 18px;
+      border: none;
+      padding: 14px 22px;
+      border-radius: 999px;
+      background: #fff;
+      color: #b30059;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background: #ffd1e8;
+    }
+
+    .mensagem-extra {
+      display: none;
+      margin-top: 20px;
+      padding: 16px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.15);
+      animation: aparecer 0.8s ease forwards;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: -40px;
+      font-size: 22px;
+      color: #ffb3d9;
+      animation: subir linear forwards;
+      z-index: 1;
+      text-shadow: 0 0 12px rgba(255,255,255,0.8);
+      pointer-events: none;
+    }
+
+    @keyframes subir {
+      0% {
+        transform: translateY(0) rotate(0deg) scale(0.8);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-110vh) rotate(360deg) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    .brilho {
+      position: fixed;
+      width: 320px;
+      height: 320px;
+      background: radial-gradient(circle, rgba(255,255,255,0.22), transparent 65%);
+      border-radius: 50%;
+      z-index: 0;
+      animation: flutuar 8s infinite alternate ease-in-out;
+    }
+
+    .brilho.um {
+      top: 8%;
+      left: -90px;
+    }
+
+    .brilho.dois {
+      bottom: 5%;
+      right: -90px;
+      animation-delay: 1.5s;
+    }
+
+    @keyframes flutuar {
+      from {
+        transform: translateY(0);
+      }
+      to {
+        transform: translateY(45px);
+      }
+    }
+
+    @media (max-width: 420px) {
+      h1 {
+        font-size: 1.65rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .container {
+        padding: 28px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="brilho um"></div>
+  <div class="brilho dois"></div>
+
+  <main class="container">
+    <div class="foto">❤️</div>
+
+    <h1>Essa página é só para você, <span class="nome">meu amor</span></h1>
+
+    <p>
+      Eu fiz essa surpresa para te lembrar o quanto você é especial para mim.
+      No meio da correria da vida, você continua sendo uma das partes mais bonitas dos meus dias.
+    </p>
+
+    <p>
+      Obrigado por existir, por me fazer sorrir e por ser essa pessoa incrível.
+      Meu coração fica feliz só de pensar em você.
+    </p>
+
+    <p>
+      Eu te amo mais do que consigo explicar em palavras. ❤️
+    </p>
+
+    <button onclick="mostrarMensagem()">Clique aqui, amor</button>
+
+    <div class="mensagem-extra" id="mensagemExtra">
+      Você é meu presente, minha paz e meu motivo de sorrir.  
+      Que essa surpresa simples consiga mostrar um pouquinho do amor enorme que sinto por você. 💖
+    </div>
+
+    <div class="assinatura">
+      Com amor,<br>
+      Daniel ❤️
+    </div>
+  </main>
+
+  <script>
+    function criarCoracao() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+
+      const coracoes = ["❤️", "💖", "💕", "💘", "💗"];
+      heart.innerHTML = coracoes[Math.floor(Math.random() * coracoes.length)];
+
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 3 + 4) + "s";
+      heart.style.fontSize = (Math.random() * 18 + 18) + "px";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 7000);
+    }
+
+    setInterval(criarCoracao, 280);
+
+    function mostrarMensagem() {
+      const mensagem = document.getElementById("mensagemExtra");
+      mensagem.style.display = "block";
+
+      for (let i = 0; i < 20; i++) {
+        setTimeout(criarCoracao, i * 80);
+      }
+    }
+  </script>
+
+</body>
+</html>
